@@ -1,0 +1,39 @@
+.card-depoimento {
+  padding: var(--espaco-md);
+  border: 1px solid var(--cor-areia);
+  background: var(--cor-branco);
+  position: relative;
+}
+
+.card-depoimento__aspas {
+  font-family: var(--fonte-titulo);
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--cor-dourado);
+  opacity: 0.2;
+  margin-bottom: -1rem;
+}
+
+.card-depoimento__texto {
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: var(--espaco-sm);
+}
+
+.card-depoimento__autor {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.card-depoimento__autor strong {
+  font-family: var(--fonte-corpo);
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.card-depoimento__autor span {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}

@@ -1,0 +1,23 @@
+.missao {
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-branco);
+}
+
+.missao__inner {
+  text-align: center;
+  max-width: 800px;
+}
+
+.missao__linha {
+  width: 40px;
+  height: 2px;
+  background: var(--cor-dourado);
+  margin: 0 auto var(--espaco-md);
+}
+
+.missao__texto {
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--cor-carvao);
+  margin: 0 auto;
+}

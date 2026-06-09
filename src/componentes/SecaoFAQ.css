@@ -1,0 +1,63 @@
+.secao-faq {
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-branco);
+}
+
+.secao-faq__titulo {
+  text-align: center;
+  margin-bottom: var(--espaco-lg);
+}
+
+.secao-faq__lista {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.secao-faq__item {
+  border-bottom: 1px solid var(--cor-areia);
+}
+
+.secao-faq__pergunta {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--espaco-sm) 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--fonte-corpo);
+  font-size: 1rem;
+  font-weight: 400;
+  text-align: left;
+  color: var(--cor-carvao);
+  transition: color 0.2s;
+}
+
+.secao-faq__pergunta:hover {
+  color: var(--cor-dourado);
+}
+
+.secao-faq__icone {
+  font-size: 1.25rem;
+  color: var(--cor-dourado);
+  margin-left: var(--espaco-sm);
+  flex-shrink: 0;
+}
+
+.secao-faq__resposta {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.secao-faq__item--aberto .secao-faq__resposta {
+  max-height: 300px;
+  padding-bottom: var(--espaco-sm);
+}
+
+.secao-faq__resposta p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin: 0;
+}

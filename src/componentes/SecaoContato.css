@@ -1,0 +1,19 @@
+.secao-contato {
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-areia);
+  text-align: center;
+}
+
+.secao-contato__inner {
+  max-width: 600px;
+}
+
+.secao-contato__titulo {
+  margin-bottom: var(--espaco-sm);
+}
+
+.secao-contato__texto {
+  margin: 0 auto var(--espaco-md);
+  font-size: 1.05rem;
+  opacity: 0.8;
+}

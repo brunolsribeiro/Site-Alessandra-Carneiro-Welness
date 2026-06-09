@@ -1,0 +1,132 @@
+.contato__cabecalho {
+  padding: 120px 0 var(--espaco-lg);
+  text-align: center;
+  background: var(--cor-branco);
+}
+
+.contato__titulo {
+  margin-bottom: var(--espaco-sm);
+}
+
+.contato__subtitulo {
+  margin: 0 auto;
+  font-size: 1.05rem;
+  opacity: 0.75;
+  max-width: 550px;
+}
+
+.contato__conteudo {
+  padding: var(--espaco-lg) 0 var(--espaco-xl);
+  background: var(--cor-fundo);
+}
+
+.contato__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--espaco-xl);
+  align-items: start;
+}
+
+.contato__campo {
+  margin-bottom: var(--espaco-sm);
+}
+
+.contato__campo label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  color: var(--cor-carvao);
+}
+
+.contato__campo input,
+.contato__campo textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--cor-areia);
+  background: var(--cor-branco);
+  font-family: var(--fonte-corpo);
+  font-size: 0.95rem;
+  color: var(--cor-carvao);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.contato__campo input:focus,
+.contato__campo textarea:focus {
+  border-color: var(--cor-dourado);
+}
+
+.contato__campo textarea {
+  resize: vertical;
+}
+
+.contato__sucesso {
+  text-align: center;
+  padding: var(--espaco-lg) 0;
+}
+
+.contato__sucesso-icone {
+  font-size: 3rem;
+  color: var(--cor-dourado);
+  display: block;
+  margin-bottom: var(--espaco-sm);
+}
+
+.contato__sucesso h2 {
+  margin-bottom: var(--espaco-xs);
+}
+
+.contato__sucesso p {
+  margin-bottom: var(--espaco-md);
+  opacity: 0.7;
+}
+
+.contato__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-md);
+}
+
+.contato__card {
+  padding: var(--espaco-md);
+  background: var(--cor-branco);
+  border: 1px solid var(--cor-areia);
+}
+
+.contato__card h3 {
+  font-family: var(--fonte-corpo);
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--cor-dourado);
+  margin-bottom: var(--espaco-xs);
+}
+
+.contato__card a {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  color: var(--cor-carvao);
+  margin-bottom: 4px;
+  transition: color 0.2s;
+}
+
+.contato__card a:hover {
+  color: var(--cor-dourado);
+}
+
+.contato__card p {
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .contato__grid {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-lg);
+  }
+}

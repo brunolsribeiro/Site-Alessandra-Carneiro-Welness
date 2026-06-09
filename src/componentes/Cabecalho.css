@@ -1,0 +1,115 @@
+.cabecalho {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(248, 246, 241, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--cor-areia);
+}
+
+.cabecalho__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.cabecalho__monograma {
+  font-family: var(--fonte-titulo);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--cor-dourado);
+  letter-spacing: 0.15em;
+}
+
+.cabecalho__nav {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-md);
+}
+
+.cabecalho__nav a:not(.botao) {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--cor-carvao);
+  transition: color 0.2s;
+  position: relative;
+}
+
+.cabecalho__nav a:not(.botao)::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--cor-dourado);
+  transition: width 0.3s;
+}
+
+.cabecalho__nav a:not(.botao):hover::after,
+.cabecalho__nav a:not(.botao).active::after {
+  width: 100%;
+}
+
+.cabecalho__nav a:not(.botao).active {
+  color: var(--cor-dourado);
+}
+
+.cabecalho__hamburguer {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.cabecalho__hamburguer span {
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--cor-carvao);
+  transition: all 0.3s;
+}
+
+.cabecalho__hamburguer--aberto span:nth-child(1) {
+  transform: rotate(45deg) translate(4px, 4px);
+}
+
+.cabecalho__hamburguer--aberto span:nth-child(2) {
+  opacity: 0;
+}
+
+.cabecalho__hamburguer--aberto span:nth-child(3) {
+  transform: rotate(-45deg) translate(4px, -4px);
+}
+
+@media (max-width: 768px) {
+  .cabecalho__hamburguer {
+    display: flex;
+  }
+
+  .cabecalho__nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    flex-direction: column;
+    background: var(--cor-branco);
+    padding: 5rem 2rem 2rem;
+    gap: var(--espaco-md);
+    box-shadow: -4px 0 20px rgba(0,0,0,0.05);
+    transition: right 0.3s ease;
+  }
+
+  .cabecalho__nav--aberto {
+    right: 0;
+  }
+}

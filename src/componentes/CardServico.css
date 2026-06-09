@@ -1,0 +1,28 @@
+.card-servico {
+  padding: var(--espaco-md);
+  border: 1px solid var(--cor-areia);
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.card-servico:hover {
+  border-color: var(--cor-dourado);
+  transform: translateY(-4px);
+}
+
+.card-servico__icone {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: var(--espaco-sm);
+}
+
+.card-servico__titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.25rem;
+  margin-bottom: var(--espaco-xs);
+}
+
+.card-servico__descricao {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  line-height: 1.7;
+}

@@ -1,0 +1,55 @@
+.como-funciona {
+  padding: var(--espaco-xl) 0;
+  background: var(--cor-branco);
+}
+
+.como-funciona__titulo {
+  text-align: center;
+  margin-bottom: var(--espaco-lg);
+}
+
+.como-funciona__passos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espaco-lg);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.como-funciona__passo {
+  text-align: center;
+}
+
+.como-funciona__numero {
+  font-family: var(--fonte-titulo);
+  font-size: 3rem;
+  color: var(--cor-dourado);
+  opacity: 0.4;
+  display: block;
+  margin-bottom: var(--espaco-sm);
+}
+
+.como-funciona__linha {
+  width: 30px;
+  height: 1px;
+  background: var(--cor-dourado);
+  margin: 0 auto var(--espaco-sm);
+}
+
+.como-funciona__passo-titulo {
+  font-size: 1.1rem;
+  margin-bottom: var(--espaco-xs);
+}
+
+.como-funciona__passo-descricao {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .como-funciona__passos {
+    grid-template-columns: 1fr;
+    gap: var(--espaco-md);
+  }
+}
